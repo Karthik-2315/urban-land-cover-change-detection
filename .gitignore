@@ -1,0 +1,23 @@
+# Dataset
+data/
+
+# TensorBoard logs
+logs/
+models/logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter cache
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+
+# Large model files (uncomment if needed)
+ models/checkpoints/*.pth
+
+best_model_v4.pth
+levir_best_model.pth
